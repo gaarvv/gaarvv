@@ -9,14 +9,6 @@
 <img src="https://github-readme-stats.shion.dev/api?username=gaarvv&theme=bear&hide_border=false&include_all_commits=true&count_private=false" height="165" alt="stats graph" /> <img src="https://streak-stats.demolab.com/?user=gaarvv&theme=bear&hide_border=false" height="165" alt="streak stats" /> <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=gaarvv&theme=bear&hide_border=false&include_all_commits=true&count_private=false&layout=compact" height="165" alt="top languages" />
 </p>
 
-# 🐍 Contribution Snake:
-<p align="left">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gaarvv/gaarvv/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gaarvv/gaarvv/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/gaarvv/gaarvv/output/github-contribution-grid-snake.svg" />
-</picture>
-</p>
 
 ---
 [![](https://komarev.com/ghpvc/?username=gaarvv&icon=0&color=0)](https://visitcount.itsvg.in)
