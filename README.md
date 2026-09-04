@@ -97,16 +97,7 @@ I build end-to-end web applications — from REST/GraphQL APIs and databases on 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gaarvv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaarvv&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=gaarvv&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gaarvv&theme=tokyo-night&hide_border=true" alt="gaarvv's activity graph" />
 </p>
 
 ---
@@ -119,5 +110,3 @@ I build end-to-end web applications — from REST/GraphQL APIs and databases on 
 </p>
 
 <p align="center"><i>Thanks for stopping by — feel free to explore my repos or reach out!</i></p>
-</content>
-</invoke>
