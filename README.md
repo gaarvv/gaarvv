@@ -1,15 +1,123 @@
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/gaarvv) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/gaarvv) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:garvshrivastava2403@gmail.com)
+<h1 align="center">Hi 👋, I'm Garv Shrivastava</h1>
+<h3 align="center">Full Stack Developer | CSE 2026 Graduate | MERN & Python Stack</h3>
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-
-# 📊 GitHub Stats:
-<p align="left">
-<img src="https://github-readme-stats.shion.dev/api?username=gaarvv&theme=bear&hide_border=false&include_all_commits=true&count_private=false" height="165" alt="stats graph" /> <img src="https://streak-stats.demolab.com/?user=gaarvv&theme=bear&hide_border=false" height="165" alt="streak stats" /> <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=gaarvv&theme=bear&hide_border=false&include_all_commits=true&count_private=false&layout=compact" height="165" alt="top languages" />
+<p align="center">
+  <a href="https://linkedin.com/in/gaarvv"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://instagram.com/gaarvv"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:garvshrivastava2403@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
+<p align="center">
+  📍 Dehradun, India &nbsp;•&nbsp; 🎓 CSE, Class of 2026 &nbsp;•&nbsp; 💼 Working as a Full Stack Developer
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=gaarvv&icon=0&color=0)](https://visitcount.itsvg.in)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+### 🚀 About Me
+
+I build end-to-end web applications — from REST/GraphQL APIs and databases on the backend to responsive, polished interfaces on the frontend. I mostly work across the **MERN stack** and **Python (FastAPI)**, and I like shipping projects that are fully containerized and deployed, not just running locally.
+
+- 🔭 Currently building full-stack apps with **React, Node.js, FastAPI, and MongoDB**
+- 🌱 Exploring **Next.js**, **Docker**, and cloud deployment on **Vercel / Render / Google Cloud**
+- 🛠️ Comfortable across the stack: REST APIs, JWT auth, relational + document databases, and CI-friendly deployments
+- 💬 Ask me about **React, Express/FastAPI, MongoDB/MySQL, or Docker-based deployments**
+- ⚡ Fun fact: I like turning small everyday problems (like a to-do list) into fully containerized, production-style apps
+
+---
+
+### 🧰 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,ts,html,css,react,nextjs,nodejs,express,py,fastapi,mongodb,mysql,firebase,redis,docker,gcp,vercel,tailwind,git" />
+</p>
+
+<details>
+<summary><b>Breakdown by category</b></summary>
+<br/>
+
+**Languages:** Java, JavaScript, TypeScript, Python, HTML5, CSS3
+
+**Frontend:** React, Next.js, TailwindCSS
+
+**Backend:** Node.js, Express.js, FastAPI, JWT Authentication
+
+**Databases:** MongoDB, MySQL, Redis, Firebase
+
+**Cloud & DevOps:** Docker, Google Cloud, Cloudflare, Vercel, Render
+
+</details>
+
+---
+
+### 📌 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <h4>🐾 <a href="https://github.com/gaarvv/farm-todo">farm-todo</a></h4>
+      Full-stack to-do app with React 19, FastAPI, and MongoDB, shipped as containerized services via Docker Compose with Nginx as a reverse proxy.
+      <br/><br/>
+      <code>React</code> <code>FastAPI</code> <code>MongoDB</code> <code>Docker</code>
+    </td>
+    <td width="50%">
+      <h4>🧠 <a href="https://github.com/gaarvv/papermind">papermind</a></h4>
+      Full-stack application with separate frontend and backend services and a dedicated deployment workflow.
+      <br/><br/>
+      <code>JavaScript</code> <code>Full Stack</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4>🧙 <a href="https://github.com/gaarvv/codesage">codesage</a></h4>
+      Full-stack project with a decoupled frontend/backend architecture and its own deployment guide.
+      <br/><br/>
+      <code>Full Stack</code>
+    </td>
+    <td width="50%">
+      <h4>✈️ <a href="https://github.com/gaarvv/TravelX">TravelX</a></h4>
+      A Next.js + TypeScript travel-focused app, built on the App Router with Vercel-ready deployment.
+      <br/><br/>
+      <code>Next.js</code> <code>TypeScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" colspan="2">
+      <h4>🧶 <a href="https://github.com/gaarvv/Crochet">Crochet</a></h4>
+      A frontend-focused web project currently in early development.
+      <br/><br/>
+      <code>JavaScript</code> <code>Frontend</code>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><i>See <a href="https://github.com/gaarvv?tab=repositories">all repositories →</a></i></p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gaarvv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaarvv&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gaarvv&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gaarvv&theme=tokyo-night&hide_border=true" alt="gaarvv's activity graph" />
+</p>
+
+---
+
+### 🤝 Connect with Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/gaarvv"><img src="https://img.shields.io/badge/-Garv%20Shrivastava-0077B5?style=flat-square&logo=Linkedin&logoColor=white" /></a>
+  <a href="mailto:garvshrivastava2403@gmail.com"><img src="https://img.shields.io/badge/-garvshrivastava2403%40gmail.com-D14836?style=flat-square&logo=Gmail&logoColor=white" /></a>
+</p>
+
+<p align="center"><i>Thanks for stopping by — feel free to explore my repos or reach out!</i></p>
+</content>
+</invoke>
