@@ -93,15 +93,6 @@ I build end-to-end web applications — from REST/GraphQL APIs and databases on 
 <p align="center"><i>See <a href="https://github.com/gaarvv?tab=repositories">all repositories →</a></i></p>
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gaarvv&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ### 🤝 Connect with Me
 
 <p align="center">
