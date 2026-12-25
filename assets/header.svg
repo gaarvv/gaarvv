@@ -1,11 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="title desc">
   <title id="title">Garv Shrivastava, backend developer. Java, Spring Boot and Python.</title>
-  <desc id="desc">A yellow banknote with a woven rosette in dark purple ink. Many fine strands, and one bold strand that goes round once.</desc>
+  <desc id="desc">A sheet of original banknote designs. The first is the profile header; the README shows the others by name, such as header.svg#results.</desc>
   <style>
     text { fill: #2a1a6e; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
     .name { font-size: 110px; font-weight: 900; }
     .role { font-size: 40px; font-weight: 600; }
-    .one { font-size: 150px; font-weight: 900; text-anchor: middle; }
+    .mid { font-weight: 900; text-anchor: middle; }
+    .halo { paint-order: stroke; stroke-width: 16; stroke-linejoin: round; }
+    .num { font-size: 180px; font-weight: 900; }
+    .label { font-size: 58px; font-weight: 700; }
+    .project { font-size: 112px; font-weight: 900; }
+    .line { font-size: 52px; font-weight: 600; }
+    .head { font-size: 42px; font-weight: 800; }
+    .items { font-size: 44px; font-weight: 600; }
     @media (prefers-reduced-motion: no-preference) {
       .fine { animation: draw 3s ease-in-out backwards; }
       .bold { animation: draw 2.4s ease-in-out 1.4s backwards; }
@@ -15,9 +22,13 @@
       to { stroke-dasharray: 1 1; stroke-dashoffset: 0; }
     }
   </style>
+  <view id="results" viewBox="0 500 1200 400"/>
+  <view id="offerava" viewBox="0 1000 1200 400"/>
+  <view id="papermind" viewBox="0 1500 1200 400"/>
+  <view id="codesage" viewBox="0 2000 1200 400"/>
+  <view id="stack" viewBox="0 2500 1200 400"/>
   <defs>
-    <path id="strand" pathLength="1" d="M292 0
-      C292 30 268.6 58.9 234.4 74.6S157.5 92.1 125.7 89S73.9 79.5 65.1 86.2S56.9 113.8 51.2 145.2S32 217.3 7.6 245.9S-51.1 289.1 -79.9 280.9
+    <path id="strand" pathLength="1" d="M292 0C292 30 268.6 58.9 234.4 74.6S157.5 92.1 125.7 89S73.9 79.5 65.1 86.2S56.9 113.8 51.2 145.2S32 217.3 7.6 245.9S-51.1 289.1 -79.9 280.9
       S-130.2 242.2 -135.9 205.1S-131.7 126.3 -120 96.5S-96.7 49.4 -100.7 39S-125 23.5 -153.7 9.5S-217.8 -28.7 -238.6 -60S-264 -128.2 -248.3 -153.7
       S-197.3 -191.5 -160.1 -186.8S-85.4 -161.3 -60 -141.8S-21 -106.5 -10 -107.5S11.6 -126.6 32.9 -150.4S87.2 -201.6 123 -213S195.6 -218.9 215.8 -196.7
       S238.2 -137.4 223.5 -102.8S178.5 -38 152.8 -18.9S108.2 8.9 106.2 19.8S118.7 45.8 135.7 72.9S170 139.1 171.2 176.6S157 248 130.2 261.4
@@ -34,67 +45,302 @@
       S158.8 224.5 123 213S54.3 174.2 32.9 150.4S1.1 108.6 -10 107.5S-34.6 122.4 -60 141.8S-122.8 182.1 -160.1 186.8S-232.5 179.2 -248.3 153.7
       S-259.4 91.3 -238.6 60S-182.4 4.6 -153.7 -9.5S-104.7 -28.7 -100.7 -39S-108.2 -66.8 -120 -96.5S-141.6 -167.9 -135.9 -205.1S-108.7 -272.6 -79.9 -280.9
       S-16.8 -274.5 7.6 -245.9S45.5 -176.7 51.2 -145.2S56.2 -92.9 65.1 -86.2S93.9 -85.8 125.7 -89S200.3 -90.2 234.4 -74.6S292 -30 292 0Z"/>
+    <path id="offer" pathLength="1" d="M299 0C299 16.3 272.3 31.1 246.9 40.8S203.6 57.6 189.4 64.3S156.7 74.5 132.1 70.6S83.5 57.1 80.1 61.5S92.3 86.6 102.4 109.3S113.9 150.9 111.1 166.3
+      S106 200.9 103.3 227.9S93.1 284.6 77.4 288.8S40.4 271.1 24.5 249S-2.9 211.5 -13.1 199.6S-31.4 170.6 -34 145.9S-33.6 95.4 -38.7 93.3
+      S-59.7 111.6 -79.1 127.2S-116.2 149.1 -131.9 150.4S-166.6 154.4 -193.4 158.7S-250.8 163.6 -258.9 149.5S-251.4 109.2 -234.2 88.1S-205.1 51.9 -196.2 39
+      S-172.9 13.8 -149.7 4.9S-100.9 -7.7 -100.1 -13.2S-123.2 -28.8 -143.3 -43.5S-174.1 -73.7 -179.4 -88.5S-192.2 -121 -203.4 -145.7S-223 -199.9 -211.4 -211.4
+      S-170.5 -214.5 -145.7 -203.4S-103.2 -184.6 -88.5 -179.4S-58.1 -163.5 -43.5 -143.3S-18.6 -99.4 -13.2 -100.1S-4 -126.5 4.9 -149.7S26.1 -187.2 39 -196.2
+      S67.1 -217 88.1 -234.2S135.4 -267.1 149.5 -258.9S163.1 -220.2 158.7 -193.4S151.6 -147.5 150.4 -131.9S142.9 -98.5 127.2 -79.1S91.2 -43.7 93.3 -38.7
+      S121.1 -36.6 145.9 -34S187.6 -23.2 199.6 -13.1S226.9 8.6 249 24.5S293 61.6 288.8 77.4S254.9 100.5 227.9 103.3S181.7 108.3 166.3 111.1
+      S132.1 112.5 109.3 102.4S65.9 76.8 61.5 80.1S66.7 107.5 70.6 132.1S71 175.2 64.3 189.4S50.4 221.4 40.8 246.9S16.3 299 0 299
+      S-31.1 272.3 -40.8 246.9S-57.6 203.6 -64.3 189.4S-74.5 156.7 -70.6 132.1S-57.1 83.5 -61.5 80.1S-86.6 92.3 -109.3 102.4S-150.9 113.9 -166.3 111.1
+      S-200.9 106 -227.9 103.3S-284.6 93.1 -288.8 77.4S-271.1 40.4 -249 24.5S-211.5 -2.9 -199.6 -13.1S-170.6 -31.4 -145.9 -34S-95.4 -33.6 -93.3 -38.7
+      S-111.6 -59.7 -127.2 -79.1S-149.1 -116.2 -150.4 -131.9S-154.4 -166.6 -158.7 -193.4S-163.6 -250.8 -149.5 -258.9S-109.2 -251.4 -88.1 -234.2S-51.9 -205.1 -39 -196.2
+      S-13.8 -172.9 -4.9 -149.7S7.7 -100.9 13.2 -100.1S28.8 -123.2 43.5 -143.3S73.7 -174.1 88.5 -179.4S121 -192.2 145.7 -203.4S199.9 -223 211.4 -211.4
+      S214.5 -170.5 203.4 -145.7S184.6 -103.2 179.4 -88.5S163.5 -58.1 143.3 -43.5S99.4 -18.6 100.1 -13.2S126.5 -4 149.7 4.9S187.2 26.1 196.2 39
+      S217 67.1 234.2 88.1S267.1 135.4 258.9 149.5S220.2 163.1 193.4 158.7S147.5 151.6 131.9 150.4S98.5 142.9 79.1 127.2S43.7 91.2 38.7 93.3
+      S36.6 121.1 34 145.9S23.2 187.6 13.1 199.6S-8.6 226.9 -24.5 249S-61.6 293 -77.4 288.8S-100.5 254.9 -103.3 227.9S-108.3 181.7 -111.1 166.3
+      S-112.5 132.1 -102.4 109.3S-76.8 65.9 -80.1 61.5S-107.5 66.7 -132.1 70.6S-175.2 71 -189.4 64.3S-221.4 50.4 -246.9 40.8S-299 16.3 -299 0
+      S-272.3 -31.1 -246.9 -40.8S-203.6 -57.6 -189.4 -64.3S-156.7 -74.5 -132.1 -70.6S-83.5 -57.1 -80.1 -61.5S-92.3 -86.6 -102.4 -109.3S-113.9 -150.9 -111.1 -166.3
+      S-106 -200.9 -103.3 -227.9S-93.1 -284.6 -77.4 -288.8S-40.4 -271.1 -24.5 -249S2.9 -211.5 13.1 -199.6S31.4 -170.6 34 -145.9S33.6 -95.4 38.7 -93.3
+      S59.7 -111.6 79.1 -127.2S116.2 -149.1 131.9 -150.4S166.6 -154.4 193.4 -158.7S250.8 -163.6 258.9 -149.5S251.4 -109.2 234.2 -88.1S205.1 -51.9 196.2 -39
+      S172.9 -13.8 149.7 -4.9S100.9 7.7 100.1 13.2S123.2 28.8 143.3 43.5S174.1 73.7 179.4 88.5S192.2 121 203.4 145.7S223 199.9 211.4 211.4
+      S170.5 214.5 145.7 203.4S103.2 184.6 88.5 179.4S58.1 163.5 43.5 143.3S18.6 99.4 13.2 100.1S4 126.5 -4.9 149.7S-26.1 187.2 -39 196.2
+      S-67.1 217 -88.1 234.2S-135.4 267.1 -149.5 258.9S-163.1 220.2 -158.7 193.4S-151.6 147.5 -150.4 131.9S-142.9 98.5 -127.2 79.1S-91.2 43.7 -93.3 38.7
+      S-121.1 36.6 -145.9 34S-187.6 23.2 -199.6 13.1S-226.9 -8.6 -249 -24.5S-293 -61.6 -288.8 -77.4S-254.9 -100.5 -227.9 -103.3S-181.7 -108.3 -166.3 -111.1
+      S-132.1 -112.5 -109.3 -102.4S-65.9 -76.8 -61.5 -80.1S-66.7 -107.5 -70.6 -132.1S-71 -175.2 -64.3 -189.4S-50.4 -221.4 -40.8 -246.9S-16.3 -299 0 -299
+      S31.1 -272.3 40.8 -246.9S57.6 -203.6 64.3 -189.4S74.5 -156.7 70.6 -132.1S57.1 -83.5 61.5 -80.1S86.6 -92.3 109.3 -102.4S150.9 -113.9 166.3 -111.1
+      S200.9 -106 227.9 -103.3S284.6 -93.1 288.8 -77.4S271.1 -40.4 249 -24.5S211.5 2.9 199.6 13.1S170.6 31.4 145.9 34S95.4 33.6 93.3 38.7
+      S111.6 59.7 127.2 79.1S149.1 116.2 150.4 131.9S154.4 166.6 158.7 193.4S163.6 250.8 149.5 258.9S109.2 251.4 88.1 234.2S51.9 205.1 39 196.2
+      S13.8 172.9 4.9 149.7S-7.7 100.9 -13.2 100.1S-28.8 123.2 -43.5 143.3S-73.7 174.1 -88.5 179.4S-121 192.2 -145.7 203.4S-199.9 223 -211.4 211.4
+      S-214.5 170.5 -203.4 145.7S-184.6 103.2 -179.4 88.5S-163.5 58.1 -143.3 43.5S-99.4 18.6 -100.1 13.2S-126.5 4 -149.7 -4.9S-187.2 -26.1 -196.2 -39
+      S-217 -67.1 -234.2 -88.1S-267.1 -135.4 -258.9 -149.5S-220.2 -163.1 -193.4 -158.7S-147.5 -151.6 -131.9 -150.4S-98.5 -142.9 -79.1 -127.2S-43.7 -91.2 -38.7 -93.3
+      S-36.6 -121.1 -34 -145.9S-23.2 -187.6 -13.1 -199.6S8.6 -226.9 24.5 -249S61.6 -293 77.4 -288.8S100.5 -254.9 103.3 -227.9S108.3 -181.7 111.1 -166.3
+      S112.5 -132.1 102.4 -109.3S76.8 -65.9 80.1 -61.5S107.5 -66.7 132.1 -70.6S175.2 -71 189.4 -64.3S221.4 -50.4 246.9 -40.8S299 -16.3 299 0Z"/>
+    <path id="paper" pathLength="1" d="M285 0C285 17.3 271 34.1 249.3 43.1S198.9 53.3 173.9 50.6S127.7 42.1 117.1 39.1S106.5 35.7 116.8 39.8S147.5 51.9 169 64.9S212.7 96.3 224.5 116.6
+      S237.4 158.7 226.9 172.5S195.1 191.2 172.4 185.2S126.1 162.8 107.8 145.5S76.2 110.8 69.6 101.9S63.2 92.9 68.9 102.4S86 130.6 95.3 154
+      S111 205.4 108.2 228.7S93 270 76.2 274.6S39.7 270.3 25.2 251.7S1.9 205.9 -2.2 181.1S-6.4 134.3 -6.3 123.3S-5.9 112.2 -7.1 123.2
+      S-10.6 156 -17.3 180.3S-35.9 230.7 -52.3 247.5S-89.4 271.2 -105.5 264.8S-132 239.2 -132.3 215.7S-123.1 165.1 -111.4 142.8S-86.4 103.1 -79.6 94.3
+      S-72.6 85.8 -80.2 93.8S-102.8 117.8 -122.9 133S-168.2 161.9 -191.4 165.4S-235.3 161.8 -244.2 146.9S-249.8 110.5 -235.8 91.6S-197.9 56.9 -175.1 46.3
+      S-131.1 29.8 -120.5 26.9S-109.7 24.3 -120.6 26.2S-153.1 31.5 -178.3 31.5S-231.9 27.1 -252.5 15.9S-285.2 -13.6 -283.3 -30.8S-265.8 -63.2 -243.2 -69.8
+      S-192 -74.5 -167.4 -69.1S-122.4 -55.6 -112.2 -51.5S-102.1 -47.1 -111.9 -52.2S-141 -67.6 -161 -82.8S-201 -118.7 -210.6 -140.2S-218.8 -183.4 -206.9 -196
+      S-173.3 -211.1 -151.4 -202.7S-107.7 -175.5 -91.4 -156.3S-63.8 -118.4 -58.1 -108.9S-52.8 -99.2 -57.5 -109.2S-71.3 -139.1 -78.1 -163.4S-88.2 -216.2 -82.8 -239.1
+      S-63.2 -278.4 -46.1 -281.2S-10.2 -273 2.2 -253S20.4 -204.9 21.8 -179.8S20.9 -132.8 19.6 -121.9S18 -110.9 20.3 -121.7S27.4 -153.9 36.7 -177.3
+      S60.6 -225.4 78.7 -240.4S118.2 -259.9 133.5 -251.8S157.1 -223.5 154.8 -200.1S140.3 -150.8 126.1 -129.9S97 -93.1 89.3 -85.1S81.5 -77.4 89.9 -84.6
+      S115 -106 136.6 -118.9S184.7 -142.8 208.2 -143.8S251.4 -135.4 258.7 -119.7S260.3 -82.9 244.3 -65.6S202.9 -35.1 179 -27.1S133.6 -15.4 122.7 -13.7
+      S111.7 -12.3 122.7 -13S155.7 -14.8 180.7 -12S233.4 -1.9 252.7 11.5S282.1 44.3 278.3 61.3S257.4 91.5 234.2 95.6S182.8 94.8 158.9 86.8
+      S115.7 68.5 105.9 63.3S96.4 57.8 105.6 63.9S132.9 82.4 151.1 99.8S187 139.8 194.2 162.1S197.7 206 184.5 217.2S149.5 228.6 128.6 217.9
+      S88.1 186.1 74 165.3S50.6 124.6 46 114.5S41.7 104.3 45.3 114.8S55.9 146 59.9 170.9S64.3 224.4 56.5 246.6S32.8 283.6 15.4 284.6
+      S-19.4 272.5 -29.5 251.3S-42.5 201.5 -41.1 176.4S-35.1 129.8 -32.7 119S-29.9 108.3 -33.4 118.8S-43.9 150.1 -55.7 172.3S-84.6 217.6 -104.3 230.5
+      S-145.6 245.6 -159.9 235.9S-180.3 205.2 -175.5 182.2S-155.7 134.7 -139.5 115.5S-106.5 82.1 -98 75S-89.4 68.1 -98.5 74.4S-125.8 92.9 -148.6 103.5
+      S-199 122 -222.5 120.4S-264.5 107.4 -270.1 91S-267.7 54.2 -250 38.8S-205.5 13 -180.9 7.6S-134.5 0.9 -123.4 0.4S-112.4 0.2 -123.4 -0.4
+      S-156.3 -2.1 -180.9 -7.6S-232.3 -23.3 -250 -38.8S-275.6 -74.6 -270.1 -91S-246 -118.8 -222.5 -120.4S-171.5 -114 -148.6 -103.5S-107.6 -80.6 -98.5 -74.4
+      S-89.6 -67.9 -98 -75S-123.2 -96.3 -139.5 -115.5S-170.8 -159.2 -175.5 -182.2S-174.3 -226.2 -159.9 -235.9S-123.9 -243.5 -104.3 -230.5S-67.5 -194.5 -55.7 -172.3
+      S-36.8 -129.3 -33.4 -118.8S-30.2 -108.2 -32.7 -119S-39.8 -151.2 -41.1 -176.4S-39.6 -230.1 -29.5 -251.3S-1.9 -285.5 15.4 -284.6S48.7 -268.8 56.5 -246.6
+      S64 -195.7 59.9 -170.9S48.9 -125.2 45.3 -114.8S41.5 -104.5 46 -114.5S59.8 -144.4 74 -165.3S107.7 -207.1 128.6 -217.9S171.3 -228.4 184.5 -217.2
+      S201.4 -184.5 194.2 -162.1S169.4 -117.1 151.1 -99.8S114.7 -70.1 105.6 -63.9S96.2 -58.1 105.9 -63.3S135.1 -78.8 158.9 -86.8S211.1 -99.7 234.2 -95.6
+      S274.6 -78.2 278.3 -61.3S272 -25 252.7 -11.5S205.7 9.3 180.7 12S133.8 13.6 122.7 13S111.7 12 122.7 13.7S155.2 19 179 27.1
+      S228.4 48.3 244.3 65.6S265.9 103.9 258.7 119.7S231.7 144.7 208.2 143.8S158.1 131.9 136.6 118.9S98.2 91.8 89.9 84.6S81.7 77.2 89.3 85.1
+      S112 109.1 126.1 129.9S152.6 176.7 154.8 200.1S148.8 243.7 133.5 251.8S96.8 255.4 78.7 240.4S46.1 200.7 36.7 177.3S22.6 132.5 20.3 121.7
+      S18.3 110.9 19.6 121.9S23.2 154.6 21.8 179.8S14.5 233 2.2 253S-29 284.1 -46.1 281.2S-77.5 262 -82.8 239.1S-84.8 187.7 -78.1 163.4
+      S-62.2 119.2 -57.5 109.2S-52.5 99.4 -58.1 108.9S-75.1 137.1 -91.4 156.3S-129.4 194.3 -151.4 202.7S-195 208.6 -206.9 196S-220.2 161.6 -210.6 140.2
+      S-181.1 98.1 -161 82.8S-121.6 57.3 -111.9 52.2S-101.9 47.3 -112.2 51.5S-142.8 63.7 -167.4 69.1S-220.6 76.3 -243.2 69.8S-281.5 48.1 -283.3 30.8
+      S-273.1 -4.6 -252.5 -15.9S-203.5 -31.5 -178.3 -31.5S-131.5 -28 -120.6 -26.2S-109.8 -24 -120.5 -26.9S-152.2 -35.7 -175.1 -46.3S-221.8 -72.7 -235.8 -91.6
+      S-253.1 -132.1 -244.2 -146.9S-214.7 -168.9 -191.4 -165.4S-143 -148.2 -122.9 -133S-87.7 -101.9 -80.2 -93.8S-72.9 -85.6 -79.6 -94.3S-99.6 -120.5 -111.4 -142.8
+      S-132.6 -192.1 -132.3 -215.7S-121.6 -258.3 -105.5 -264.8S-68.7 -264.4 -52.3 -247.5S-24.1 -204.5 -17.3 -180.3S-8.2 -134.2 -7.1 -123.2S-6.2 -112.2 -6.3 -123.3
+      S-6.3 -156.2 -2.2 -181.1S10.7 -233.2 25.2 -251.7S59.5 -279.3 76.2 -274.6S105.3 -252 108.2 -228.7S104.6 -177.4 95.3 -154S74.7 -111.8 68.9 -102.4
+      S62.9 -93.1 69.6 -101.9S89.5 -128.2 107.8 -145.5S149.7 -179.2 172.4 -185.2S216.4 -186.3 226.9 -172.5S236.4 -136.9 224.5 -116.6S190.6 -77.9 169 -64.9
+      S127.1 -43.8 116.8 -39.8S106.5 -36 117.1 -39.1S148.8 -47.9 173.9 -50.6S227.6 -52 249.3 -43.1S285 -17.3 285 0Z"/>
+    <path id="sage" pathLength="1" d="M292 0C292 42.3 273.8 83.6 247.5 109.1S188.5 144.7 161.6 143.3S113.4 130.1 98.8 118.1S75.7 94.2 72.2 87.6S70.4 79.6 76.4 84S93.1 98.5 102.9 114.6
+      S121.2 153.5 118.8 180.3S101.9 238.1 72.8 260.5S0.3 295 -41.6 289S-121.7 259.1 -143.3 229.4S-170.1 166 -164.8 139.6S-144.9 93.7 -131 81
+      S-104 61.6 -97 59S-88.8 58.4 -94 63.7S-110.7 78.1 -128.1 85.5S-169.2 98.2 -195.4 92S-250.2 67 -268.2 35S-292.1 -41.7 -280.2 -82.3
+      S-239.2 -157.3 -206.7 -174.4S-140.1 -192 -114.7 -183S-72.1 -156.8 -61.5 -141.2S-46.1 -111.7 -44.6 -104.4S-45.1 -96.2 -49.7 -102.1S-61.6 -120.7 -66.4 -138.9
+      S-73.1 -181.4 -63.2 -206.5S-30.7 -257.1 3.5 -270.5S82.8 -283.2 121.3 -265.6S189.7 -214.4 202.1 -179.8S210 -111.3 197.5 -87.5S165.4 -49.1 148.5 -40.8
+      S117.2 -29.8 109.7 -29.3S101.6 -31 108.1 -34.7S128.2 -43.8 147 -46S190 -46.5 213.4 -33.2S258.9 6.2 267.2 42S268.5 122.3 245.6 157.9
+      S185.2 218.3 149.2 225.6S80.3 223.7 58.5 207.9S25 170.8 19.2 152.8S12.8 120.2 13.4 112.8S16.2 105 18.9 112S25.1 133.2 24.6 152
+      S19 194.7 2.5 216S-43 255.4 -79.6 258.5S-159.2 248.4 -191.2 220.7S-242.4 152.2 -244.5 115.6S-232.8 47.7 -214.1 28.3S-172.6 0.5 -154 -2.7
+      S-120.8 -4.4 -113.5 -2.8S-106.2 1.1 -113.5 2.8S-135.4 5.9 -154 2.7S-195.4 -8.9 -214.1 -28.3S-246.7 -78.9 -244.5 -115.6S-223.2 -193 -191.2 -220.7
+      S-116.2 -261.6 -79.6 -258.5S-14 -237.2 2.5 -216S24.1 -170.9 24.6 -152S21.6 -118.9 18.9 -112S14 -105.3 13.4 -112.8S13.5 -134.8 19.2 -152.8
+      S36.6 -192.2 58.5 -207.9S113.2 -232.9 149.2 -225.6S222.8 -193.5 245.6 -157.9S275.5 -77.7 267.2 -42S236.8 19.9 213.4 33.2S165.7 48.2 147 46
+      S114.7 38.3 108.1 34.7S102.2 28.9 109.7 29.3S131.5 32.5 148.5 40.8S185 63.6 197.5 87.5S214.4 145.2 202.1 179.8S159.8 248 121.3 265.6
+      S37.7 283.8 3.5 270.5S-53.4 231.6 -63.2 206.5S-71.3 157.2 -66.4 138.9S-54.2 108 -49.7 102.1S-43.1 97.1 -44.6 104.4S-50.9 125.6 -61.5 141.2
+      S-89.3 174.1 -114.7 183S-174.2 191.6 -206.7 174.4S-268.3 122.9 -280.2 82.3S-286.3 -3 -268.2 -35S-221.6 -85.8 -195.4 -92S-145.4 -92.9 -128.1 -85.5
+      S-99.2 -69 -94 -63.7S-90 -56.5 -97 -59S-117.1 -68.2 -131 -81S-159.6 -113.1 -164.8 -139.6S-164.8 -199.7 -143.3 -229.4S-83.4 -283 -41.6 -289
+      S43.7 -282.9 72.8 -260.5S116.4 -207.2 118.8 -180.3S112.6 -130.7 102.9 -114.6S82.5 -88.4 76.4 -84S68.7 -81 72.2 -87.6S84.2 -106.2 98.8 -118.1
+      S134.7 -141.9 161.6 -143.3S221.1 -134.7 247.5 -109.1S292 -42.3 292 0Z"/>
+    <g id="w1">
+      <use href="#strand" transform="rotate(0.00)"/>
+      <use href="#strand" transform="rotate(0.71)"/>
+      <use href="#strand" transform="rotate(1.41)"/>
+      <use href="#strand" transform="rotate(2.12)"/>
+      <use href="#strand" transform="rotate(2.82)"/>
+      <use href="#strand" transform="rotate(3.53)"/>
+      <use href="#strand" transform="rotate(4.24)"/>
+      <use href="#strand" transform="rotate(4.94)"/>
+      <use href="#strand" transform="rotate(5.65)"/>
+      <use href="#strand" transform="rotate(6.35)"/>
+      <use href="#strand" transform="rotate(7.06)"/>
+      <use href="#strand" transform="rotate(7.76)"/>
+      <use href="#strand" transform="rotate(8.47)"/>
+      <use href="#strand" transform="rotate(9.18)"/>
+      <use href="#strand" transform="rotate(9.88)"/>
+      <use href="#strand" transform="rotate(10.59)"/>
+      <use href="#strand" transform="rotate(11.29)"/>
+      <use href="#strand" transform="rotate(12.00)"/>
+    </g>
+    <g id="w2">
+      <use href="#offer" transform="rotate(0.00)"/>
+      <use href="#offer" transform="rotate(0.64)"/>
+      <use href="#offer" transform="rotate(1.29)"/>
+      <use href="#offer" transform="rotate(1.93)"/>
+      <use href="#offer" transform="rotate(2.57)"/>
+      <use href="#offer" transform="rotate(3.21)"/>
+      <use href="#offer" transform="rotate(3.86)"/>
+      <use href="#offer" transform="rotate(4.50)"/>
+      <use href="#offer" transform="rotate(5.14)"/>
+      <use href="#offer" transform="rotate(5.79)"/>
+      <use href="#offer" transform="rotate(6.43)"/>
+      <use href="#offer" transform="rotate(7.07)"/>
+      <use href="#offer" transform="rotate(7.71)"/>
+      <use href="#offer" transform="rotate(8.36)"/>
+    </g>
+    <g id="w3">
+      <use href="#paper" transform="rotate(0.00)"/>
+      <use href="#paper" transform="rotate(0.62)"/>
+      <use href="#paper" transform="rotate(1.24)"/>
+      <use href="#paper" transform="rotate(1.86)"/>
+      <use href="#paper" transform="rotate(2.48)"/>
+      <use href="#paper" transform="rotate(3.10)"/>
+      <use href="#paper" transform="rotate(3.72)"/>
+      <use href="#paper" transform="rotate(4.34)"/>
+      <use href="#paper" transform="rotate(4.97)"/>
+      <use href="#paper" transform="rotate(5.59)"/>
+      <use href="#paper" transform="rotate(6.21)"/>
+      <use href="#paper" transform="rotate(6.83)"/>
+    </g>
+    <g id="w4">
+      <use href="#sage" transform="rotate(0.00)"/>
+      <use href="#sage" transform="rotate(0.82)"/>
+      <use href="#sage" transform="rotate(1.64)"/>
+      <use href="#sage" transform="rotate(2.45)"/>
+      <use href="#sage" transform="rotate(3.27)"/>
+      <use href="#sage" transform="rotate(4.09)"/>
+      <use href="#sage" transform="rotate(4.91)"/>
+      <use href="#sage" transform="rotate(5.73)"/>
+      <use href="#sage" transform="rotate(6.55)"/>
+      <use href="#sage" transform="rotate(7.36)"/>
+      <use href="#sage" transform="rotate(8.18)"/>
+      <use href="#sage" transform="rotate(9.00)"/>
+      <use href="#sage" transform="rotate(9.82)"/>
+      <use href="#sage" transform="rotate(10.64)"/>
+      <use href="#sage" transform="rotate(11.45)"/>
+      <use href="#sage" transform="rotate(12.27)"/>
+      <use href="#sage" transform="rotate(13.09)"/>
+      <use href="#sage" transform="rotate(13.91)"/>
+      <use href="#sage" transform="rotate(14.73)"/>
+      <use href="#sage" transform="rotate(15.55)"/>
+      <use href="#sage" transform="rotate(16.36)"/>
+      <use href="#sage" transform="rotate(17.18)"/>
+      <use href="#sage" transform="rotate(18.00)"/>
+      <use href="#sage" transform="rotate(18.82)"/>
+    </g>
     <path id="wave" d="M-20 0q30 -22 60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0"/>
+    <g id="waves" fill="none" stroke="#2a1a6e" stroke-opacity=".13">
+      <use href="#wave" y="0"/>
+      <use href="#wave" y="16"/>
+      <use href="#wave" y="32"/>
+      <use href="#wave" y="48"/>
+      <use href="#wave" y="64"/>
+      <use href="#wave" y="80"/>
+      <use href="#wave" y="96"/>
+      <use href="#wave" y="112"/>
+      <use href="#wave" y="128"/>
+      <use href="#wave" y="144"/>
+      <use href="#wave" y="160"/>
+      <use href="#wave" y="176"/>
+      <use href="#wave" y="192"/>
+      <use href="#wave" y="208"/>
+      <use href="#wave" y="224"/>
+      <use href="#wave" y="240"/>
+      <use href="#wave" y="256"/>
+      <use href="#wave" y="272"/>
+      <use href="#wave" y="288"/>
+      <use href="#wave" y="304"/>
+      <use href="#wave" y="320"/>
+      <use href="#wave" y="336"/>
+      <use href="#wave" y="352"/>
+      <use href="#wave" y="368"/>
+      <use href="#wave" y="384"/>
+    </g>
+    <clipPath id="cash"><rect x="-205" y="-150" width="410" height="300"/></clipPath>
   </defs>
 
+  <!-- header -->
   <rect width="1200" height="400" fill="#ffc53d"/>
-  <g fill="none" stroke="#2a1a6e" stroke-opacity=".13">
-    <use href="#wave" y="0"/>
-    <use href="#wave" y="16"/>
-    <use href="#wave" y="32"/>
-    <use href="#wave" y="48"/>
-    <use href="#wave" y="64"/>
-    <use href="#wave" y="80"/>
-    <use href="#wave" y="96"/>
-    <use href="#wave" y="112"/>
-    <use href="#wave" y="128"/>
-    <use href="#wave" y="144"/>
-    <use href="#wave" y="160"/>
-    <use href="#wave" y="176"/>
-    <use href="#wave" y="192"/>
-    <use href="#wave" y="208"/>
-    <use href="#wave" y="224"/>
-    <use href="#wave" y="240"/>
-    <use href="#wave" y="256"/>
-    <use href="#wave" y="272"/>
-    <use href="#wave" y="288"/>
-    <use href="#wave" y="304"/>
-    <use href="#wave" y="320"/>
-    <use href="#wave" y="336"/>
-    <use href="#wave" y="352"/>
-    <use href="#wave" y="368"/>
-    <use href="#wave" y="384"/>
-  </g>
+  <use href="#waves"/>
   <rect x="14" y="14" width="1172" height="372" fill="none" stroke="#2a1a6e" stroke-width="3"/>
-
   <circle cx="1002" cy="200" r="291" fill="#ffc53d"/>
-  <g class="fine" transform="translate(1002 200)" fill="none" stroke="#2a1a6e" stroke-opacity=".8">
-    <use href="#strand" transform="rotate(0.00)"/>
-    <use href="#strand" transform="rotate(0.71)"/>
-    <use href="#strand" transform="rotate(1.41)"/>
-    <use href="#strand" transform="rotate(2.12)"/>
-    <use href="#strand" transform="rotate(2.82)"/>
-    <use href="#strand" transform="rotate(3.53)"/>
-    <use href="#strand" transform="rotate(4.24)"/>
-    <use href="#strand" transform="rotate(4.94)"/>
-    <use href="#strand" transform="rotate(5.65)"/>
-    <use href="#strand" transform="rotate(6.35)"/>
-    <use href="#strand" transform="rotate(7.06)"/>
-    <use href="#strand" transform="rotate(7.76)"/>
-    <use href="#strand" transform="rotate(8.47)"/>
-    <use href="#strand" transform="rotate(9.18)"/>
-    <use href="#strand" transform="rotate(9.88)"/>
-    <use href="#strand" transform="rotate(10.59)"/>
-    <use href="#strand" transform="rotate(11.29)"/>
-    <use href="#strand" transform="rotate(12.00)"/>
-  </g>
-  <g class="bold" transform="translate(1002 200)" fill="none" stroke="#2a1a6e" stroke-width="4.5">
-    <use href="#strand" transform="rotate(6.00)"/>
-  </g>
-  <text class="one" x="1002" y="253">1</text>
-
+  <g class="fine" transform="translate(1002 200)" fill="none" stroke="#2a1a6e" stroke-opacity=".8"><use href="#w1"/></g>
+  <g class="bold" transform="translate(1002 200)" fill="none" stroke="#2a1a6e" stroke-width="4.5"><use href="#strand" transform="rotate(6)"/></g>
+  <text class="mid" x="1002" y="253" font-size="150">1</text>
   <text class="name" x="52" y="136" textLength="248" lengthAdjust="spacingAndGlyphs">Garv</text>
   <text class="name" x="52" y="240" textLength="612" lengthAdjust="spacingAndGlyphs">Shrivastava</text>
   <text class="role" x="56" y="304">Backend developer.</text>
   <text class="role" x="56" y="352">Java, Spring Boot and Python.</text>
+
+  <!-- results -->
+  <g transform="translate(0 500)">
+    <g transform="translate(222 206) rotate(-5)">
+      <rect x="-205" y="-150" width="410" height="300" fill="#c8b6f2"/>
+      <g clip-path="url(#cash)"><g transform="translate(170 -120) scale(0.56)" fill="none" stroke="#2a1a6e" stroke-opacity="0.75" stroke-width="1.6"><use href="#w2"/></g></g>
+      <rect x="-205" y="-150" width="410" height="300" fill="none" stroke="#2a1a6e" stroke-width="5"/>
+      <rect x="-193" y="-138" width="386" height="276" fill="none" stroke="#2a1a6e" stroke-width="1.5"/>
+      <text class="num halo" x="-172" y="46" stroke="#c8b6f2">0</text>
+      <text class="label halo" x="-168" y="116" stroke="#c8b6f2">duplicates</text>
+    </g>
+    <g transform="translate(604 194) rotate(3)">
+      <rect x="-205" y="-150" width="410" height="300" fill="#63cfe3"/>
+      <g clip-path="url(#cash)"><g transform="translate(170 -120) scale(0.56)" fill="none" stroke="#2a1a6e" stroke-opacity="0.75" stroke-width="1.6"><use href="#w3"/></g></g>
+      <rect x="-205" y="-150" width="410" height="300" fill="none" stroke="#2a1a6e" stroke-width="5"/>
+      <rect x="-193" y="-138" width="386" height="276" fill="none" stroke="#2a1a6e" stroke-width="1.5"/>
+      <text class="num halo" x="-172" y="46" stroke="#63cfe3">12×</text>
+      <text class="label halo" x="-168" y="116" stroke="#63cfe3">faster</text>
+    </g>
+    <g transform="translate(978 206) rotate(-3)">
+      <rect x="-205" y="-150" width="410" height="300" fill="#f97fb0"/>
+      <g clip-path="url(#cash)"><g transform="translate(170 -120) scale(0.56)" fill="none" stroke="#2a1a6e" stroke-opacity="0.75" stroke-width="1.6"><use href="#w4"/></g></g>
+      <rect x="-205" y="-150" width="410" height="300" fill="none" stroke="#2a1a6e" stroke-width="5"/>
+      <rect x="-193" y="-138" width="386" height="276" fill="none" stroke="#2a1a6e" stroke-width="1.5"/>
+      <text class="num halo" x="-172" y="46" stroke="#f97fb0">1</text>
+      <text class="label halo" x="-168" y="116" stroke="#f97fb0">scheduler</text>
+    </g>
+  </g>
+
+  <!-- projects -->
+  <g transform="translate(0 1000)">
+    <rect width="1200" height="400" fill="#c8b6f2"/>
+    <use href="#waves"/>
+    <rect x="14" y="14" width="1172" height="372" fill="none" stroke="#2a1a6e" stroke-width="5"/>
+    <circle cx="1002" cy="200" r="294" fill="#c8b6f2"/>
+    <g transform="translate(1002 200) scale(1)" fill="none" stroke="#2a1a6e" stroke-opacity="0.8" stroke-width="1"><use href="#w2"/></g>
+    <text class="mid" x="1002" y="231.68" font-size="88">100</text>
+    <text class="project" x="52" y="200">Offerava</text>
+    <text class="line" x="56" y="290">Matches you to jobs</text>
+  </g>
+  <g transform="translate(0 1500)">
+    <rect width="1200" height="400" fill="#63cfe3"/>
+    <use href="#waves"/>
+    <rect x="14" y="14" width="1172" height="372" fill="none" stroke="#2a1a6e" stroke-width="5"/>
+    <circle cx="1002" cy="200" r="294" fill="#63cfe3"/>
+    <g transform="translate(1002 200) scale(1)" fill="none" stroke="#2a1a6e" stroke-opacity="0.8" stroke-width="1"><use href="#w3"/></g>
+    <text class="mid" x="1002" y="261.2" font-size="170">?</text>
+    <text class="project" x="52" y="200">PaperMind</text>
+    <text class="line" x="56" y="290">Answers from your PDFs</text>
+  </g>
+  <g transform="translate(0 2000)">
+    <rect width="1200" height="400" fill="#f97fb0"/>
+    <use href="#waves"/>
+    <rect x="14" y="14" width="1172" height="372" fill="none" stroke="#2a1a6e" stroke-width="5"/>
+    <circle cx="1002" cy="200" r="294" fill="#f97fb0"/>
+    <g transform="translate(1002 200)" fill="none" stroke="#2a1a6e" stroke-opacity=".8" stroke-dasharray=".6 1"><use href="#w4"/></g>
+    <text class="mid" x="1002" y="246.8" font-size="130">+1</text>
+    <text class="project" x="52" y="200">CodeSage</text>
+    <text class="line" x="56" y="290">Being rebuilt</text>
+  </g>
+
+  <!-- stack -->
+  <g transform="translate(0 2500)">
+    <g transform="translate(14 6)">
+      <rect width="1160" height="91" fill="#ffc53d"/>
+      <path d="M0 13H1160M0 26H1160M0 39H1160M0 52H1160M0 65H1160M0 78H1160" fill="none" stroke="#2a1a6e" stroke-opacity=".16"/>
+      <rect x="2" y="2" width="1156" height="87" fill="none" stroke="#2a1a6e" stroke-width="4"/>
+      <rect x="0" y="0" width="252" height="91" fill="#2a1a6e"/>
+      <text class="head" x="22" y="60" style="fill:#ffc53d">Backend</text>
+      <text class="items" x="278" y="60">Java, Spring Boot, Python, FastAPI</text>
+    </g>
+    <g transform="translate(34 105)">
+      <rect width="1160" height="91" fill="#c8b6f2"/>
+      <path d="M0 13H1160M0 26H1160M0 39H1160M0 52H1160M0 65H1160M0 78H1160" fill="none" stroke="#2a1a6e" stroke-opacity=".16"/>
+      <rect x="2" y="2" width="1156" height="87" fill="none" stroke="#2a1a6e" stroke-width="4"/>
+      <rect x="0" y="0" width="252" height="91" fill="#2a1a6e"/>
+      <text class="head" x="22" y="60" style="fill:#c8b6f2">Data</text>
+      <text class="items" x="278" y="60">PostgreSQL, MySQL, Redis, MongoDB</text>
+    </g>
+    <g transform="translate(4 204)">
+      <rect width="1160" height="91" fill="#63cfe3"/>
+      <path d="M0 13H1160M0 26H1160M0 39H1160M0 52H1160M0 65H1160M0 78H1160" fill="none" stroke="#2a1a6e" stroke-opacity=".16"/>
+      <rect x="2" y="2" width="1156" height="87" fill="none" stroke="#2a1a6e" stroke-width="4"/>
+      <rect x="0" y="0" width="252" height="91" fill="#2a1a6e"/>
+      <text class="head" x="22" y="60" style="fill:#63cfe3">Concepts</text>
+      <text class="items" x="278" y="60">Concurrency control, idempotency</text>
+    </g>
+    <g transform="translate(26 303)">
+      <rect width="1160" height="91" fill="#f97fb0"/>
+      <path d="M0 13H1160M0 26H1160M0 39H1160M0 52H1160M0 65H1160M0 78H1160" fill="none" stroke="#2a1a6e" stroke-opacity=".16"/>
+      <rect x="2" y="2" width="1156" height="87" fill="none" stroke="#2a1a6e" stroke-width="4"/>
+      <rect x="0" y="0" width="252" height="91" fill="#2a1a6e"/>
+      <text class="head" x="22" y="60" style="fill:#f97fb0">Tools</text>
+      <text class="items" x="278" y="60">Docker, Maven, Git, Postman</text>
+    </g>
+  </g>
 </svg>
