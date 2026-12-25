@@ -67,25 +67,11 @@ I build end-to-end web applications — from REST/GraphQL APIs and databases on 
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="50%" colspan="2">
       <h4>🧙 <a href="https://github.com/gaarvv/codesage">codesage</a></h4>
       Full-stack project with a decoupled frontend/backend architecture and its own deployment guide.
       <br/><br/>
       <code>Full Stack</code>
-    </td>
-    <td width="50%">
-      <h4>✈️ <a href="https://github.com/gaarvv/TravelX">TravelX</a></h4>
-      A Next.js + TypeScript travel-focused app, built on the App Router with Vercel-ready deployment.
-      <br/><br/>
-      <code>Next.js</code> <code>TypeScript</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" colspan="2">
-      <h4>🧶 <a href="https://github.com/gaarvv/Crochet">Crochet</a></h4>
-      A frontend-focused web project currently in early development.
-      <br/><br/>
-      <code>JavaScript</code> <code>Frontend</code>
     </td>
   </tr>
 </table>
