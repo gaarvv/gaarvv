@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Garv Shrivastava</h1>
-<h3 align="center">Full Stack Developer | CSE 2026 Graduate | MERN & Python Stack</h3>
+<h3 align="center">Backend Developer | Java, Spring Boot & Python</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/gaarvv"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -8,44 +8,42 @@
 </p>
 
 <p align="center">
-  📍 Dehradun, India &nbsp;•&nbsp; 🎓 CSE, Class of 2026 &nbsp;•&nbsp; 💼 Working as a Full Stack Developer
+  📍 Dehradun, India &nbsp;•&nbsp; 🎓 CSE, Class of 2026 &nbsp;•&nbsp; 💼 Software Engineer at Dabhand Solutions
 </p>
 
 ---
 
 ### 🚀 About Me
 
-I build end-to-end web applications — from REST/GraphQL APIs and databases on the backend to responsive, polished interfaces on the frontend. I mostly work across the **MERN stack** and **Python (FastAPI)**, and I like shipping projects that are fully containerized and deployed, not just running locally.
+I'm a backend developer. At Dabhand Solutions I work in **Java and Spring Boot** on Erovians, a B2B marketplace, and its social platform. Outside work I build and ship my own products in **Python and FastAPI**.
 
-- 🔭 Currently building full-stack apps with **React, Node.js, FastAPI, and MongoDB**
-- 🌱 Exploring **Next.js**, **Docker**, and cloud deployment on **Vercel / Render / Google Cloud**
-- 🛠️ Comfortable across the stack: REST APIs, JWT auth, relational + document databases, and CI-friendly deployments
-- 💬 Ask me about **React, Express/FastAPI, MongoDB/MySQL, or Docker-based deployments**
-- ⚡ Fun fact: I like turning small everyday problems (like a to-do list) into fully containerized, production-style apps
+Some of what I've done at work:
+
+- 💸 **Escrow payouts that run once:** 0 duplicates in a 200-attempt concurrency test, on more than ₹3 crore of payouts
+- ⚡ **A company listing made 12× faster:** from 293.6 ms to 24.4 ms at the median, using composite indexes and reworked queries
+- 🔒 **Scheduled jobs that run once across servers:** one elected scheduler, guarded by a Redis lock
+
+I've also solved 450+ data structures and algorithms problems on [LeetCode](https://leetcode.com/u/gaarvv) and Codeforces.
 
 ---
 
 ### 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,html,css,react,nextjs,nodejs,express,py,fastapi,mongodb,mysql,firebase,redis,docker,gcp,vercel,tailwind,git" />
+  <img alt="Java, Spring, Python, FastAPI, PostgreSQL, MySQL, Redis, MongoDB, Docker, Maven, Git, Postman, JavaScript, TypeScript, React and Next.js" src="https://skillicons.dev/icons?i=java,spring,py,fastapi,postgres,mysql,redis,mongodb,docker,maven,git,postman,js,ts,react,nextjs" />
 </p>
 
-<details>
-<summary><b>Breakdown by category</b></summary>
-<br/>
+**Languages:** Java, Python, SQL, JavaScript, TypeScript
 
-**Languages:** Java, JavaScript, TypeScript, Python, HTML5, CSS3
+**Backend:** Spring Boot, Spring MVC, JPA and Hibernate, FastAPI, REST APIs
 
-**Frontend:** React, Next.js, TailwindCSS
+**Data:** PostgreSQL, MySQL, Redis, MongoDB, indexing and query tuning
 
-**Backend:** Node.js, Express.js, FastAPI, JWT Authentication
+**Concepts:** concurrency control, distributed locking, idempotency, caching, LLM integration
 
-**Databases:** MongoDB, MySQL, Redis, Firebase
+**Tools and hosting:** Docker, Maven, Git, Postman, Vercel, Render
 
-**Cloud & DevOps:** Docker, Google Cloud, Cloudflare, Vercel, Render
-
-</details>
+**Also:** React and Next.js for the frontends of my own projects
 
 ---
 
