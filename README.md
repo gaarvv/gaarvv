@@ -54,24 +54,30 @@ I build end-to-end web applications — from REST/GraphQL APIs and databases on 
 <table>
   <tr>
     <td width="50%">
+      <h4>🎯 <a href="https://github.com/gaarvv/offerava">Offerava</a></h4>
+      A job-matching platform that collects openings from employers' career pages, scores each one out of 100 against your resume, and writes a one-page resume for the job you pick. <a href="https://offerava.vercel.app">Visit the live site →</a>
+      <br/><br/>
+      <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>LLMs</code>
+    </td>
+    <td width="50%">
+      <h4>🧠 <a href="https://github.com/gaarvv/papermind">PaperMind</a></h4>
+      An AI app that answers questions about your PDFs using retrieval-augmented generation (RAG), and shows the file and page each answer came from.
+      <br/><br/>
+      <code>FastAPI</code> <code>ChromaDB</code> <code>Groq</code> <code>React</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4>🧙 <a href="https://github.com/gaarvv/codesage">CodeSage</a></h4>
+      An AI code reviewer. Paste code to get a quality score, bugs with suggested fixes, and time and space complexity. It also explains code and converts it between 13 languages.
+      <br/><br/>
+      <code>FastAPI</code> <code>Groq</code> <code>React</code>
+    </td>
+    <td width="50%">
       <h4>🐾 <a href="https://github.com/gaarvv/farm-todo">farm-todo</a></h4>
       Full-stack to-do app with React 19, FastAPI, and MongoDB, shipped as containerized services via Docker Compose with Nginx as a reverse proxy.
       <br/><br/>
       <code>React</code> <code>FastAPI</code> <code>MongoDB</code> <code>Docker</code>
-    </td>
-    <td width="50%">
-      <h4>🧠 <a href="https://github.com/gaarvv/papermind">papermind</a></h4>
-      Full-stack application with separate frontend and backend services and a dedicated deployment workflow.
-      <br/><br/>
-      <code>JavaScript</code> <code>Full Stack</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" colspan="2">
-      <h4>🧙 <a href="https://github.com/gaarvv/codesage">codesage</a></h4>
-      Full-stack project with a decoupled frontend/backend architecture and its own deployment guide.
-      <br/><br/>
-      <code>Full Stack</code>
     </td>
   </tr>
 </table>
