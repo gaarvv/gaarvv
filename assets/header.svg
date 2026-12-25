@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">Garv Shrivastava, backend developer. Java, Spring Boot and Python.</title>
+  <desc id="desc">A yellow banknote with a woven rosette in dark purple ink. Many fine strands, and one bold strand that goes round once.</desc>
+  <style>
+    text { fill: #2a1a6e; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .name { font-size: 110px; font-weight: 900; }
+    .role { font-size: 40px; font-weight: 600; }
+    .one { font-size: 150px; font-weight: 900; text-anchor: middle; }
+    @media (prefers-reduced-motion: no-preference) {
+      .fine { animation: draw 3s ease-in-out backwards; }
+      .bold { animation: draw 2.4s ease-in-out 1.4s backwards; }
+    }
+    @keyframes draw {
+      from { stroke-dasharray: 1 1; stroke-dashoffset: 1; }
+      to { stroke-dasharray: 1 1; stroke-dashoffset: 0; }
+    }
+  </style>
+  <defs>
+    <path id="strand" pathLength="1" d="M292 0
+      C292 30 268.6 58.9 234.4 74.6S157.5 92.1 125.7 89S73.9 79.5 65.1 86.2S56.9 113.8 51.2 145.2S32 217.3 7.6 245.9S-51.1 289.1 -79.9 280.9
+      S-130.2 242.2 -135.9 205.1S-131.7 126.3 -120 96.5S-96.7 49.4 -100.7 39S-125 23.5 -153.7 9.5S-217.8 -28.7 -238.6 -60S-264 -128.2 -248.3 -153.7
+      S-197.3 -191.5 -160.1 -186.8S-85.4 -161.3 -60 -141.8S-21 -106.5 -10 -107.5S11.6 -126.6 32.9 -150.4S87.2 -201.6 123 -213S195.6 -218.9 215.8 -196.7
+      S238.2 -137.4 223.5 -102.8S178.5 -38 152.8 -18.9S108.2 8.9 106.2 19.8S118.7 45.8 135.7 72.9S170 139.1 171.2 176.6S157 248 130.2 261.4
+      S67 266.7 37.7 243.1S-12.3 182.1 -23.6 152.2S-38.2 101.6 -48.1 96.7S-76.5 101.6 -107.2 110.6S-180.3 125.5 -216.7 116.4S-281.5 83.1 -287 53.7
+      S-274.8 -8.6 -244.1 -30.2S-171.8 -61.6 -139.9 -64.4S-87.3 -64.6 -79.8 -72.8S-76.8 -101.4 -77 -133.4S-71.3 -207.7 -52.6 -240.3S-2.9 -293.5 26.9 -290.8
+      S83.5 -262 95.9 -226.5S106.3 -148.4 100.2 -116.9S86 -66.3 91.8 -56.9S118.5 -46.1 149.3 -37.6S219.3 -11.8 245.5 15.1S283.1 77.5 272.3 105.5
+      S229.2 152 191.7 154.2S113.6 142.8 85.1 128.4S40.2 100.8 29.6 103.9S11.9 126.6 -4.7 153.9S-48.7 214.2 -81.8 232S-152 251.1 -176 233
+      S-208.9 178.8 -200.8 142.1S-168.5 70.2 -146.8 46.7S-108 11.1 -108 0S-125 -23.2 -146.8 -46.7S-192.7 -105.4 -200.8 -142.1S-199.9 -215 -176 -233
+      S-114.8 -249.9 -81.8 -232S-21.4 -181.2 -4.7 -153.9S18.9 -106.9 29.6 -103.9S56.5 -113.9 85.1 -128.4S154.2 -156.5 191.7 -154.2S261.5 -133.4 272.3 -105.5
+      S271.7 -42.1 245.5 -15.1S180.2 29 149.3 37.6S97.7 47.4 91.8 56.9S94.1 85.5 100.2 116.9S108.3 191.1 95.9 226.5S56.8 288 26.9 290.8
+      S-33.9 272.9 -52.6 240.3S-77.2 165.4 -77 133.4S-72.3 81 -79.8 72.8S-108 67.1 -139.9 64.4S-213.4 51.9 -244.1 30.2S-292.5 -24.2 -287 -53.7
+      S-253.2 -107.3 -216.7 -116.4S-137.9 -119.5 -107.2 -110.6S-58.1 -91.7 -48.1 -96.7S-35 -122.3 -23.6 -152.2S8.5 -219.5 37.7 -243.1S103.3 -274.8 130.2 -261.4
+      S172.5 -214.2 171.2 -176.6S152.7 -99.9 135.7 -72.9S104.1 -30.7 106.2 -19.8S127.2 -0.2 152.8 18.9S208.8 68.2 223.5 102.8S236 174.6 215.8 196.7
+      S158.8 224.5 123 213S54.3 174.2 32.9 150.4S1.1 108.6 -10 107.5S-34.6 122.4 -60 141.8S-122.8 182.1 -160.1 186.8S-232.5 179.2 -248.3 153.7
+      S-259.4 91.3 -238.6 60S-182.4 4.6 -153.7 -9.5S-104.7 -28.7 -100.7 -39S-108.2 -66.8 -120 -96.5S-141.6 -167.9 -135.9 -205.1S-108.7 -272.6 -79.9 -280.9
+      S-16.8 -274.5 7.6 -245.9S45.5 -176.7 51.2 -145.2S56.2 -92.9 65.1 -86.2S93.9 -85.8 125.7 -89S200.3 -90.2 234.4 -74.6S292 -30 292 0Z"/>
+    <path id="wave" d="M-20 0q30 -22 60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0"/>
+  </defs>
+
+  <rect width="1200" height="400" fill="#ffc53d"/>
+  <g fill="none" stroke="#2a1a6e" stroke-opacity=".13">
+    <use href="#wave" y="0"/>
+    <use href="#wave" y="16"/>
+    <use href="#wave" y="32"/>
+    <use href="#wave" y="48"/>
+    <use href="#wave" y="64"/>
+    <use href="#wave" y="80"/>
+    <use href="#wave" y="96"/>
+    <use href="#wave" y="112"/>
+    <use href="#wave" y="128"/>
+    <use href="#wave" y="144"/>
+    <use href="#wave" y="160"/>
+    <use href="#wave" y="176"/>
+    <use href="#wave" y="192"/>
+    <use href="#wave" y="208"/>
+    <use href="#wave" y="224"/>
+    <use href="#wave" y="240"/>
+    <use href="#wave" y="256"/>
+    <use href="#wave" y="272"/>
+    <use href="#wave" y="288"/>
+    <use href="#wave" y="304"/>
+    <use href="#wave" y="320"/>
+    <use href="#wave" y="336"/>
+    <use href="#wave" y="352"/>
+    <use href="#wave" y="368"/>
+    <use href="#wave" y="384"/>
+  </g>
+  <rect x="14" y="14" width="1172" height="372" fill="none" stroke="#2a1a6e" stroke-width="3"/>
+
+  <circle cx="1002" cy="200" r="291" fill="#ffc53d"/>
+  <g class="fine" transform="translate(1002 200)" fill="none" stroke="#2a1a6e" stroke-opacity=".8">
+    <use href="#strand" transform="rotate(0.00)"/>
+    <use href="#strand" transform="rotate(0.71)"/>
+    <use href="#strand" transform="rotate(1.41)"/>
+    <use href="#strand" transform="rotate(2.12)"/>
+    <use href="#strand" transform="rotate(2.82)"/>
+    <use href="#strand" transform="rotate(3.53)"/>
+    <use href="#strand" transform="rotate(4.24)"/>
+    <use href="#strand" transform="rotate(4.94)"/>
+    <use href="#strand" transform="rotate(5.65)"/>
+    <use href="#strand" transform="rotate(6.35)"/>
+    <use href="#strand" transform="rotate(7.06)"/>
+    <use href="#strand" transform="rotate(7.76)"/>
+    <use href="#strand" transform="rotate(8.47)"/>
+    <use href="#strand" transform="rotate(9.18)"/>
+    <use href="#strand" transform="rotate(9.88)"/>
+    <use href="#strand" transform="rotate(10.59)"/>
+    <use href="#strand" transform="rotate(11.29)"/>
+    <use href="#strand" transform="rotate(12.00)"/>
+  </g>
+  <g class="bold" transform="translate(1002 200)" fill="none" stroke="#2a1a6e" stroke-width="4.5">
+    <use href="#strand" transform="rotate(6.00)"/>
+  </g>
+  <text class="one" x="1002" y="253">1</text>
+
+  <text class="name" x="52" y="136" textLength="248" lengthAdjust="spacingAndGlyphs">Garv</text>
+  <text class="name" x="52" y="240" textLength="612" lengthAdjust="spacingAndGlyphs">Shrivastava</text>
+  <text class="role" x="56" y="304">Backend developer.</text>
+  <text class="role" x="56" y="352">Java, Spring Boot and Python.</text>
+</svg>
