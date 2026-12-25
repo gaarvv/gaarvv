@@ -52,20 +52,26 @@ I've also solved 450+ data structures and algorithms problems on [LeetCode](http
 <table>
   <tr>
     <td width="50%">
+      <h4>💸 <a href="https://github.com/gaarvv/payout-api">Payout API</a></h4>
+      A payout service that moves money once, even when requests repeat, race each other or time out. Tested against a real PostgreSQL with 200 identical requests at once. <a href="https://payout-api-xv6b.onrender.com">Try to break it →</a>
+      <br/><br/>
+      <code>Java 21</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code>
+    </td>
+    <td width="50%">
       <h4>🎯 <a href="https://github.com/gaarvv/offerava">Offerava</a></h4>
       A job-matching platform that collects openings from employers' career pages, scores each one out of 100 against your resume, and writes a one-page resume for the job you pick. <a href="https://offerava.vercel.app">Visit the live site →</a>
       <br/><br/>
       <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>LLMs</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h4>🧠 <a href="https://github.com/gaarvv/papermind">PaperMind</a></h4>
       An AI app that answers questions about your PDFs using retrieval-augmented generation (RAG), and shows the file and page each answer came from.
       <br/><br/>
       <code>FastAPI</code> <code>ChromaDB</code> <code>Groq</code> <code>React</code>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2">
+    <td width="50%">
       <h4>🧙 <a href="https://github.com/gaarvv/codesage">CodeSage</a></h4>
       An AI code reviewer. Paste code to get a quality score, bugs with suggested fixes, and time and space complexity. It also explains code and converts it between 13 languages.
       <br/><br/>
