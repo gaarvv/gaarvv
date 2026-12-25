@@ -65,17 +65,11 @@ I've also solved 450+ data structures and algorithms problems on [LeetCode](http
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td colspan="2">
       <h4>🧙 <a href="https://github.com/gaarvv/codesage">CodeSage</a></h4>
       An AI code reviewer. Paste code to get a quality score, bugs with suggested fixes, and time and space complexity. It also explains code and converts it between 13 languages.
       <br/><br/>
       <code>FastAPI</code> <code>Groq</code> <code>React</code>
-    </td>
-    <td width="50%">
-      <h4>🐾 <a href="https://github.com/gaarvv/farm-todo">farm-todo</a></h4>
-      Full-stack to-do app with React 19, FastAPI, and MongoDB, shipped as containerized services via Docker Compose with Nginx as a reverse proxy.
-      <br/><br/>
-      <code>React</code> <code>FastAPI</code> <code>MongoDB</code> <code>Docker</code>
     </td>
   </tr>
 </table>
